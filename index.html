@@ -161,6 +161,34 @@ footer{max-width:1000px;margin:0 auto;padding:24px 20px 40px;color:var(--muted);
 .how{background:rgba(31,138,76,.1);border-radius:10px;padding:8px 12px;margin:6px 0 8px;font-size:.92rem}
 
 .ctx{background:#fbf6e8;border-left:4px solid #d9a441;border-radius:8px;padding:8px 12px;margin:8px 0}.ctx p{margin:.35em 0;font-size:.95em;line-height:1.5}
+
+/* ===== centrado ===== */
+header{justify-content:center;text-align:center}
+nav{justify-content:center}
+.hero,.sub,main h2,main>div>h3,.tle,#tlist h3.tle{text-align:center}
+.hero p,.sub p,.sub>.lead{margin-left:auto;margin-right:auto}
+.chips,#tlchips{justify-content:center}
+.gocards{display:flex;flex-wrap:wrap;justify-content:center}
+.gocards>*{flex:1 1 200px;max-width:235px;text-align:center}
+.goc{align-items:center;text-align:center}
+.goc span{display:block}
+.sub{margin-left:auto;margin-right:auto}
+.hero p{text-align:center}
+main ol,main ul{width:fit-content;max-width:100%;margin-left:auto;margin-right:auto;text-align:left}
+.legend{justify-content:center}
+ol.steps,.hero ol,main>div>ol{max-width:680px}
+main ol.steps,main ul.steps{margin-left:auto;margin-right:auto;width:fit-content}
+.why,.tip,.box{margin-left:auto;margin-right:auto}
+.why{max-width:760px}
+.tip{text-align:center;width:fit-content}
+.bsvw svg,.cevw svg{margin-left:auto;margin-right:auto;display:block}
+footer{text-align:center}
+.hero p,.sub,.sub p,.tip,.hero{text-wrap:balance}
+.nw{white-space:nowrap}
+
+.tvt{border-collapse:collapse;margin:8px auto;background:#fff;border-radius:8px;overflow:hidden}.tvt th,.tvt td{padding:6px 18px;border:1px solid var(--line);text-align:center}.tvt th{background:#e8efe6}.tvt tr.cur td{background:#fff4cc;font-weight:700}.tvt+p{text-align:center}
+.row button.sb b,button.sb b{color:inherit}
+#pwid button b,#pwid .sb b{color:inherit!important}
 </style>
 </head>
 <body>
@@ -3506,7 +3534,7 @@ var CHL=[
 /* ===== ACTUALIDAD ===== */
 var PW={};
 var PR=[
-["clima","🌡️","Cambio climático"],["inv","🦫","Especies invasoras"],["amr","💊","Resistencia a antibióticos"],["can","🎗️","Cáncer"],["pan","🦠","Pandemias y vacunas"],["ter","🧬","Terapia génica"],["ali","🌾","Alimentación y agricultura"],["con","🛢️","Contaminación"],["tis","🧫","Ingeniería tisular"]];
+["clima","🌡️","Cambio climático"],["inv","🦫","Especies invasoras"],["amr","💊","Resistencia a antibióticos"],["can","🎗️","Cáncer"],["pan","🦠","Pandemias y vacunas"],["ter","🧬","Terapia génica"],["ali","🌾","Alimentación y agricultura"],["con","🛢️","Contaminación"],["tis","🧫","Ingeniería tisular"],["sint","🧩","Biología sintética"]];
 var PD={
 clima:{e:"🌡️",n:"Cambio climático",
 q:"Se llama así al cambio de largo plazo del clima del planeta. Hoy se está calentando más rápido de lo normal, y la causa principal son las actividades humanas.",
@@ -3579,7 +3607,15 @@ why:["Cuando un tejido se pierde (una quemadura extensa, un órgano que falla), 
 av:["<b>Piel:</b> sustitutos de piel y cultivos de queratinocitos tratan quemaduras y heridas crónicas. En Chile hay trabajos con cultivo de queratinocitos y con piel bioartificial a partir de células madre del tejido adiposo.","<b>Vejiga, cartílago, huesos y córnea:</b> ya se han usado en pacientes, en casos acotados.","<b>Bioimpresión 3D:</b> impresoras que depositan células y biomateriales capa por capa, aún en investigación.","<b>Organoides:</b> mini órganos cultivados para probar fármacos sin usar animales (ver Cultivo celular en Técnicas)."],
 yo:["Considerar ser <b>donante de órganos</b>: hoy sigue siendo la principal solución para un trasplante.","Desconfiar de clínicas que ofrecen “regenerar” tejidos con células madre sin ensayos clínicos aprobados.","Informarte sobre ciencia chilena: universidades y hospitales trabajan en bancos de piel y cultivo de tejidos."],
 oj:"La mayoría de los órganos complejos <b>todavía no pueden fabricarse</b> para uso clínico: los éxitos son de tejidos simples. Los casos con pocos pacientes no se generalizan, y hay productos sin aprobar que se promocionan como si estuvieran probados. Esto es divulgación, no consejo médico. La actividad es un esquema muy simplificado.",
-src:[["Nature (2006): vejigas cultivadas en el laboratorio","https://www.nature.com/news/2006/060403/full/news060403-3.html"],["Wake Forest (2006): primeros órganos cultivados en humanos","https://newsroom.wakehealth.edu/News-Releases/2006/04/Wake-Forest-Physician-Reports-First-Human-Recipients-of-LaboratoryGrown-Organs"],["Rev. Chilena de Cirugía (2014): cultivo de queratinocitos en epidermólisis bullosa","https://www.redalyc.org/pdf/3455/345531967011.pdf"],["Rev. Chilena de Cirugía (2011): ingeniería tisular y medicina regenerativa","https://www.redalyc.org/pdf/3455/345531951016.pdf"]]}
+src:[["Nature (2006): vejigas cultivadas en el laboratorio","https://www.nature.com/news/2006/060403/full/news060403-3.html"],["Wake Forest (2006): primeros órganos cultivados en humanos","https://newsroom.wakehealth.edu/News-Releases/2006/04/Wake-Forest-Physician-Reports-First-Human-Recipients-of-LaboratoryGrown-Organs"],["Rev. Chilena de Cirugía (2014): cultivo de queratinocitos en epidermólisis bullosa","https://www.redalyc.org/pdf/3455/345531967011.pdf"],["Rev. Chilena de Cirugía (2011): ingeniería tisular y medicina regenerativa","https://www.redalyc.org/pdf/3455/345531951016.pdf"]]},
+sint:{e:"🧩",n:"Biología sintética",wt:"¿Cómo funciona un circuito genético?",
+q:"La <b>biología sintética</b> aplica ideas de la ingeniería a los seres vivos: en vez de solo estudiar los genes que ya existen, <b>diseña y construye</b> partes, circuitos y hasta células nuevas con funciones que la naturaleza no tiene. Un ejemplo son los <b>circuitos genéticos</b>, que hacen que una célula “decida” según las señales que recibe, de forma parecida a como un circuito electrónico usa <b>compuertas lógicas</b>.",
+st:[["2000","año en que se publicaron en <i>Nature</i> los dos primeros circuitos sintéticos: el interruptor genético (Gardner, Cantor y Collins) y el oscilador llamado “represilador” (Elowitz y Leibler), ambos en <i>E. coli</i>"],["2006","año en que se publicó la producción de ácido artemisínico, precursor de un antimalárico, en levadura modificada (equipo de Jay Keasling)"],["2010","año en que el equipo de Craig Venter creó una bacteria controlada por un genoma sintetizado químicamente (<i>Mycoplasma mycoides</i> JCVI‑syn1.0)"]],
+why:["Los genes funcionan como instrucciones que se encienden o apagan según señales. Una proteína (un <b>activador</b> o un <b>represor</b>) se pega a un <b>promotor</b>, el “interruptor” que está delante de un gen, y permite o impide que ese gen se lea. Eso se parece a un circuito: hay <b>entradas</b> (sustancias del ambiente), una <b>lógica</b> (cómo se combinan) y una <b>salida</b> (qué gen se enciende).","La biología sintética propone armar esos circuitos con <b>piezas estandarizadas</b> (promotores, represores, genes reporteros) que se combinan como bloques. Así se construyen <b>compuertas</b>: <b>AND</b> (se enciende solo si están las dos señales), <b>OR</b> (basta una), <b>NOT</b> (invierte la señal) y combinaciones como <b>NOR</b> y <b>NAND</b>.","Además de circuitos, el campo diseña <b>rutas metabólicas nuevas</b> (microbios que fabrican medicamentos o combustibles) y <b>genomas sintéticos</b>. Se prueba primero en bacterias y levaduras porque son simples y crecen rápido."],
+av:["<b>Medicamentos:</b> levaduras modificadas producen ácido artemisínico, que luego se convierte en artemisinina, componente de tratamientos contra la malaria. Esta artemisinina semisintética ya se produce a escala industrial.","<b>Biosensores:</b> bacterias diseñadas para brillar o cambiar de color al detectar un contaminante o una molécula de interés. Están sobre todo en investigación y prototipos.","<b>Terapias con células vivas:</b> se investigan bacterias y células inmunes con circuitos que activan un fármaco solo si detectan dos señales a la vez (una compuerta AND), para reducir efectos sobre el tejido sano.","<b>Genomas sintéticos:</b> tras la bacteria de 2010, el mismo instituto creó en 2016 una versión mínima con 473 genes (JCVI‑syn3.0), y un consorcio internacional trabaja en cromosomas sintéticos de levadura (proyecto Sc2.0)."],
+yo:["Practicar con la actividad: entender cómo se combinan las señales ayuda a leer noticias sobre terapias con células “programadas”.","Conocer <b>iGEM</b>, una competencia internacional de biología sintética en la que participan equipos de estudiantes.","Informarte sobre <b>bioseguridad</b>: dónde se prueban estos organismos, qué se libera al ambiente y quién lo decide."],
+oj:"Los circuitos genéticos <b>no son tan confiables como los electrónicos</b>: son lentos (tardan horas), ruidosos, dependen de la célula donde se instalan y pueden fallar o mutar. La mayoría de las aplicaciones sigue en el laboratorio; lo que ya se usa son sobre todo microbios que fabrican compuestos. También hay debate sobre <b>bioseguridad y uso indebido</b>: se diseñan “interruptores de seguridad”, pero no son infalibles.",
+src:[["Gardner, Cantor y Collins (2000): interruptor genético, Nature","https://doi.org/10.1038/35002131"],["Elowitz y Leibler (2000): oscilador sintético, Nature","https://doi.org/10.1038/35002125"],["Paddon y Keasling: artemisinina semisintética, Nature Reviews Microbiology","https://www.nature.com/articles/nrmicro3240"],["Keasling Lab: áreas de aplicación","https://keaslinglab.lbl.gov/application-areas/"],["NEB: la primera célula sintética (2010)","https://www.neb.com/en/tools-and-resources/feature-articles/synthetic-genomics-building-a-better-bacterium"]]}
 };
 /* widgets */
 PW.clima=function(b){H.hd(b,"🎛️ <b>Pruébalo: a dónde va la energía del Sol</b>");
@@ -3881,6 +3917,82 @@ reset();
 return H.loop(function(dt){if(!H.vis(c))return;tt+=dt;if(run){acc+=dt;if(acc>.3){acc=0;step()}}
 if(impOn&&impT<1){impT=Math.min(1,impT+dt/4);if(!src){for(var q=0;q<3;q++){var k2=Math.floor(Math.random()*H2()*Wd);if(g[k2]===1||g[k2]===2)g[k2]=3}}else if(!vs&&thick){for(var q2=0;q2<2;q2++){var k3=Math.floor(Math.random()*H2()*Wd);if(g[k3]===2)g[k3]=3}}}
 draw()})};
+
+PW.sint=function(b){H.hd(b,"🎛️ <b>Pruébalo: programa una bacteria con compuertas genéticas</b>");
+H.el("p","","<b>La idea:</b> una célula puede “calcular”. Recibe <b>señales químicas</b> (entradas A y B) y un <b>circuito genético</b> decide si enciende un gen. Aquí la salida es una proteína que brilla en <b>verde</b> (GFP), así se ve a simple vista. Igual que en electrónica, hay <b>compuertas lógicas</b>: cada una combina las señales de una forma distinta. <i>En el laboratorio esto tarda horas; aquí está acelerado.</i>",b);
+var GA=["AND","OR","NOT","NOR","NAND"];
+var G={AND:{n:"AND (Y)",f:function(a,c){return a&c},inv:0,bio:"un promotor que solo arranca si <b>dos proteínas activadoras</b> están pegadas a la vez (una responde a A y otra a B)."},
+OR:{n:"OR (O)",f:function(a,c){return a|c},inv:0,bio:"<b>dos promotores</b> distintos, cada uno activado por una señal, delante del mismo gen. Con que uno funcione, el gen se lee."},
+NOT:{n:"NOT (NO)",f:function(a){return 1-a},inv:1,pre:function(a){return a},bio:"la señal A activa un gen que fabrica un <b>represor</b>, y el represor <b>bloquea</b> el promotor del gen verde. Sin A no hay represor y el gen está encendido: la señal se <b>invierte</b>. (Esta compuerta usa solo A.)"},
+NOR:{n:"NOR (NI)",f:function(a,c){return 1-(a|c)},inv:1,pre:function(a,c){return a|c},bio:"es un <b>OR seguido de NOT</b>: cualquiera de las dos señales fabrica el represor que apaga el gen verde. Solo se enciende si no hay ninguna."},
+NAND:{n:"NAND (NO‑Y)",f:function(a,c){return 1-(a&c)},inv:1,pre:function(a,c){return a&c},bio:"es un <b>AND seguido de NOT</b>: solo si están A y B juntas se fabrica el represor que apaga el gen verde."}};
+var OA="#f08a24",OB="#2f78d4",GR="#2a9d5c",RD="#c0392b";
+var tab=0,gate="AND",ia=0,ib=0,gfp=0,rep=0,hold=0,seen={},c=null,OUT,TB,INFO,box,stop,t=0,frame=null,lastTxt="",bA,bB,sgm;
+H.seg(b,[[0,"1 · Explorar las compuertas"],[1,"2 · Retos de diseño"]],0,function(v){tab=+v;build()});
+box=H.el("div","","",b);
+function mix(a,b2,k){return "rgb("+[0,1,2].map(function(i){return Math.round(a[i]+(b2[i]-a[i])*k)}).join(",")+")"}
+function rr(x,y,w,h,r){c.beginPath();c.moveTo(x+r,y);c.arcTo(x+w,y,x+w,y+h,r);c.arcTo(x+w,y+h,x,y+h,r);c.arcTo(x,y+h,x,y,r);c.arcTo(x,y,x+w,y,r);c.closePath()}
+function tx(s,x,y,sz,col,al,bold){c.font=(bold?"bold ":"")+sz+"px system-ui,sans-serif";c.fillStyle=col;c.textAlign=al||"center";c.fillText(s,x,y)}
+function dna(x1,x2,y){c.strokeStyle="#8a7a5a";c.lineWidth=4;c.beginPath();c.moveTo(x1,y);c.lineTo(x2,y);c.stroke()}
+function prom(x,y,on,col,lab){c.strokeStyle=on?col:"#b5b09c";c.fillStyle=on?col:"#b5b09c";c.lineWidth=4;c.lineCap="round";c.beginPath();c.moveTo(x,y);c.lineTo(x,y-26);c.lineTo(x+20,y-26);c.stroke();c.beginPath();c.moveTo(x+18,y-33);c.lineTo(x+30,y-26);c.lineTo(x+18,y-19);c.closePath();c.fill();tx(lab,x+12,y+19,11,on?"#17302a":"#8a8570",null,on)}
+function gene(x,y,w,lab,col,lv){rr(x,y-18,w,36,7);c.fillStyle="#ece8d8";c.fill();c.globalAlpha=Math.max(0,Math.min(1,lv));c.fillStyle=col;rr(x,y-18,w,36,7);c.fill();c.globalAlpha=1;c.strokeStyle="#5a5a48";c.lineWidth=2;rr(x,y-18,w,36,7);c.stroke();tx(lab,x+w/2,y+5,13,lv>.55?"#fff":"#17302a",null,1)}
+function ball(x,y,col,on,lab,link){c.beginPath();c.arc(x,y,10,0,7);if(on){c.fillStyle=col;c.fill()}else{c.setLineDash([3,3]);c.strokeStyle="#b5b09c";c.lineWidth=2;c.stroke();c.setLineDash([])}tx(lab,x,y+4,12,on?"#fff":"#a09a85",null,1);if(on&&link){c.strokeStyle=col;c.lineWidth=2;c.beginPath();c.moveTo(x,y+10);c.lineTo(link[0],link[1]);c.stroke()}}
+function inhib(pts,lv,tbar){c.strokeStyle="rgba(192,57,43,"+(.15+.85*lv)+")";c.lineWidth=3;c.setLineDash(lv>.5?[]:[5,4]);c.beginPath();pts.forEach(function(p,i){i?c.lineTo(p[0],p[1]):c.moveTo(p[0],p[1])});c.stroke();c.setLineDash([]);var e=pts[pts.length-1];c.beginPath();c.moveTo(e[0]-11,e[1]);c.lineTo(e[0]+11,e[1]);c.stroke()}
+function inputs(){var lab=[["A",OA,ia,95],["B",OB,ib,235]];lab.forEach(function(L,i){var dim=gate==="NOT"&&i===1,on=L[2]&&!dim;c.globalAlpha=dim?.3:1;c.beginPath();c.arc(70,L[3],30,0,7);if(on){c.fillStyle=L[1];c.fill()}else{c.fillStyle="#f1eee0";c.fill();c.setLineDash([4,4]);c.strokeStyle="#b5b09c";c.lineWidth=2;c.stroke();c.setLineDash([])}tx(L[0],70,L[3]+8,24,on?"#fff":"#9a9580",null,1);tx(dim?"no se usa":on?"presente":"ausente",70,L[3]+50,12,"#46605a");if(on){c.fillStyle=L[1];for(var k=0;k<4;k++){var xx=106+((t*70+k*22)%84);c.beginPath();c.arc(xx,L[3],4,0,7);c.fill()}}c.globalAlpha=1})}
+function cellDraw(x,y,w,h,k,glow){c.save();if(glow>.3){c.shadowColor="rgba(60,220,90,"+glow+")";c.shadowBlur=26*glow}rr(x,y,w,h,Math.min(40,h/3));c.fillStyle=mix([247,243,228],[150,232,150],k);c.fill();c.restore();c.strokeStyle="#6a8f7c";c.lineWidth=3;rr(x,y,w,h,Math.min(40,h/3));c.stroke()}
+function circuit(){var g=gate,sA=ia,sB=ib,y1=170;
+if(g==="OR"){dna(215,540,y1);prom(235,y1,sA,OA,"PA");prom(335,y1,sB,OB,"PB");ball(247,y1-62,OA,sA,"A",[247,y1-38]);ball(347,y1-62,OB,sB,"B",[347,y1-38]);gene(430,y1,100,"GFP",GR,gfp)}
+else if(g==="AND"){dna(215,540,y1);prom(300,y1,sA&&sB,GR,"P (necesita A y B)");ball(292,y1-70,OA,sA,"A",[304,y1-40]);ball(326,y1-70,OB,sB,"B",[316,y1-40]);gene(430,y1,100,"GFP",GR,gfp)}
+else{var t1=100,t2=240;dna(215,540,t1);dna(215,540,t2);
+if(g==="NOT"){prom(250,t1,sA,OA,"PA");ball(262,t1-56,OA,sA,"A",[262,t1-34]);gene(370,t1,120,"Represor",RD,rep)}
+else if(g==="NOR"){prom(235,t1,sA,OA,"PA");prom(315,t1,sB,OB,"PB");ball(247,t1-56,OA,sA,"A",[247,t1-34]);ball(327,t1-56,OB,sB,"B",[327,t1-34]);gene(395,t1,120,"Represor",RD,rep)}
+else{prom(270,t1,sA&&sB,"#e0b020","P (necesita A y B)");ball(262,t1-58,OA,sA,"A",[274,t1-34]);ball(292,t1-58,OB,sB,"B",[286,t1-34]);gene(395,t1,120,"Represor",RD,rep)}
+var rx=g==="NOT"?430:455;prom(250,t2,1-rep>.5,GR,"P (siempre listo)");gene(370,t2,120,"GFP",GR,gfp);inhib([[rx,t1+18],[rx,185],[262,185],[262,t2-36]],rep)}}
+function drawExp(){var g=G[gate],out=g.f(ia,ib);c.fillStyle="#fbfaf3";c.fillRect(0,0,700,330);inputs();
+cellDraw(190,15,370,300,gfp,gfp);tx("Bacteria",205,303,12,"#46605a","left",1);
+c.strokeStyle="#8aa095";c.lineWidth=2;[95,235].forEach(function(y){c.beginPath();c.moveTo(150,y);c.lineTo(190,y);c.stroke()});
+circuit();
+tx("Resultado",630,70,14,"#17302a",null,1);c.save();if(gfp>.3){c.shadowColor="rgba(60,220,90,"+gfp+")";c.shadowBlur=22*gfp}rr(600,90,60,150,14);c.fillStyle=mix([225,220,200],[80,225,100],gfp);c.fill();c.restore();c.strokeStyle="#5a5a48";c.lineWidth=2;rr(600,90,60,150,14);c.stroke();
+tx(gfp>.5?"💡 brilla":"apagada",630,268,14,gfp>.5?"#1d7a40":"#6a6a58",null,1);tx("GFP: "+Math.round(gfp*100)+" %",630,288,12,"#46605a")}
+function keyOf(){return gate==="NOT"?""+ia:ia+""+ib}
+function why(){var o=G[gate].f(ia,ib);return {AND:o?"Los dos activadores están pegados al promotor: solo así arranca.":"Falta al menos un activador, y el promotor no arranca.",OR:o?"Al menos una señal activa su promotor, y eso basta para leer el gen.":"Ningún promotor está activo: el gen no se lee.",NOT:o?"Sin A no hay represor: el promotor del gen verde está libre.":"A hace que se fabrique el represor, que bloquea el promotor del gen verde.",NOR:o?"Sin señales no se fabrica represor: el gen verde está libre.":"Con A, con B o con ambas se fabrica el represor, que apaga el gen verde.",NAND:o?"Con una sola señal (o ninguna) no se activa el promotor del represor: el gen verde queda libre.":"Con A y B juntas se fabrica el represor, que apaga el gen verde."}[gate]}
+function updTxt(){var o=G[gate].f(ia,ib),two=gate!=="NOT",s="<b>A</b> "+(ia?"presente":"ausente")+(two?" · <b>B</b> "+(ib?"presente":"ausente"):"")+" → la bacteria queda <b>"+(o?"ENCENDIDA (1)":"apagada (0)")+"</b>. "+why();if(s!==lastTxt){OUT.innerHTML=s;lastTxt=s}}
+function renderTable(){var two=gate!=="NOT",rows=two?[[0,0],[0,1],[1,0],[1,1]]:[[0],[1]],h="<table class='tvt'><tr><th>A</th>"+(two?"<th>B</th>":"")+"<th>Resultado</th></tr>",n=0,k0=keyOf();rows.forEach(function(r){var k=r.join(""),v=seen[k];if(v!==undefined)n++;h+="<tr"+(k===k0?" class='cur'":"")+"><td>"+r[0]+"</td>"+(two?"<td>"+r[1]+"</td>":"")+"<td>"+(v===undefined?"?":v)+"</td></tr>"});h+="</table>";h+=n===rows.length?"<p class='ok'>✅ <b>Tabla completa.</b> Esta es la <b>tabla de verdad</b> de la compuerta <b>"+G[gate].n+"</b>: "+(gate==="AND"?"solo da 1 cuando las dos señales están presentes.":gate==="OR"?"da 1 si hay al menos una señal.":gate==="NOT"?"da lo contrario de la entrada.":gate==="NOR"?"da 1 solo cuando no hay ninguna señal.":"da 0 solo cuando están las dos señales.")+" Prueba otra compuerta y compara.</p>":"<p class='hint'>Prueba las combinaciones y espera un segundo: la tabla se llena sola con lo que mide la bacteria ("+n+" de "+rows.length+").</p>";TB.innerHTML=h}
+function updB(){bA.innerHTML="🟠 Sustancia A: <b>"+(ia?"PRESENTE":"ausente")+"</b>";bB.innerHTML="🔵 Sustancia B: <b>"+(gate==="NOT"?"(no se usa)":ib?"PRESENTE":"ausente")+"</b>";bB.disabled=gate==="NOT";bB.style.opacity=gate==="NOT"?.45:1}
+function resetG(){seen={};gfp=0;rep=0;hold=0;lastTxt="";INFO.innerHTML="<b>Cómo se construye "+G[gate].n+":</b> "+G[gate].bio;updB();renderTable()}
+function stepExp(dt){var g=G[gate],out=g.f(ia,ib),k=1-Math.exp(-dt*2.2);if(g.inv){rep+=(g.pre(ia,ib)-rep)*k;gfp+=((1-rep)-gfp)*k}else{gfp+=(out-gfp)*k}
+if(Math.abs(gfp-out)<.12&&(!g.inv||Math.abs(rep-g.pre(ia,ib))<.12))hold+=dt;else hold=0;
+if(hold>.6){var kk=keyOf();if(seen[kk]===undefined){seen[kk]=out;renderTable()}}updTxt()}
+var RC=[{t:"Detector de contaminantes en el agua",s:"Una bacteria debe <b>brillar si detecta arsénico o mercurio</b> (cualquiera de los dos basta).",a:"arsénico",b:"mercurio",g:"OR",w:"Basta una de las dos señales: es un <b>OR</b>, con dos promotores delante del mismo gen."},
+{t:"Terapia dirigida al tumor",s:"Una bacteria debe liberar un fármaco <b>solo si detecta a la vez</b> poco oxígeno <b>y</b> un marcador del tumor, para no dañar el tejido sano.",a:"poco oxígeno",b:"marcador del tumor",g:"AND",w:"Necesita las dos señales juntas: es un <b>AND</b>. Pedir dos señales reduce las falsas alarmas."},
+{t:"Interruptor de seguridad",s:"Una bacteria modificada solo debe vivir en el laboratorio. Produce una proteína <b>tóxica</b> siempre que <b>no</b> reciba la sustancia A que se le da en el laboratorio.",a:"sustancia A de laboratorio",b:"",g:"NOT",w:"La salida debe ser lo contrario de la entrada: es un <b>NOT</b>. Sin la sustancia, el represor no se fabrica y el gen tóxico se enciende. (Un NOR con una sola señal funcionaría igual.)"},
+{t:"Fábrica con frenos",s:"Una bacteria debe fabricar un medicamento <b>solo cuando no hay ni exceso de producto ni calor</b>. Con cualquiera de los dos, se detiene.",a:"exceso de producto",b:"calor",g:"NOR",w:"Con cualquiera de las dos señales debe apagarse, y se enciende solo sin ninguna: es un <b>NOR</b> (un OR seguido de NOT)."},
+{t:"Alarma de escasez",s:"Una bacteria debe <b>brillar mientras falte al menos un nutriente</b>. Solo se apaga cuando están los dos nutrientes presentes.",a:"nutriente 1",b:"nutriente 2",g:"NAND",w:"Se apaga solo cuando están las dos señales: es un <b>NAND</b> (un AND seguido de NOT)."}];
+var ri=0,sel=null,tested=false,score=0,solved={};
+function build(){if(stop){}box.innerHTML="";c=null;frame=null;seen={};gfp=0;rep=0;hold=0;lastTxt="";if(tab===0)buildExp();else buildRet()}
+function buildExp(){gate="AND";ia=0;ib=0;sgm=H.seg(box,GA.map(function(g){return [g,G[g].n]}),gate,function(v){gate=v;resetG()});
+INFO=H.el("p","","",box);var r=H.el("div","row","",box);bA=H.btn(r,"",function(){ia=1-ia;updB();renderTable()});bB=H.btn(r,"",function(){if(gate==="NOT")return;ib=1-ib;updB();renderTable()});H.btn(r,"↺ Borrar tabla",function(){resetG()});
+c=H.cv(box,700,330);OUT=H.el("div","out","",box);TB=H.el("div","","",box);resetG();frame=function(dt){stepExp(dt);drawExp()}}
+function buildRet(){var S=RC[ri],two=!!S.b;sel=null;tested=false;
+H.el("p","","<b>Reto "+(ri+1)+" de "+RC.length+": "+S.t+".</b> "+S.s+" Entradas: <b>A</b> = "+S.a+(two?"; <b>B</b> = "+S.b:"")+". <b>Elige la compuerta</b> que da ese comportamiento y pulsa «Probar».",box);
+H.seg(box,GA.map(function(g){return [g,G[g].n]}),"",function(v){sel=v;tested=false;draw2()});
+var r=H.el("div","row","",box);H.btn(r,"▶ Probar mi diseño",function(){if(!sel){OUT.innerHTML="Primero elige una compuerta.";return}tested=true;draw2();check()});H.btn(r,"Siguiente reto ▶",function(){ri=(ri+1)%RC.length;build()});
+c=H.cv(box,700,250);OUT=H.el("div","out","Puntaje: <b>"+Object.keys(solved).length+" de "+RC.length+"</b> retos resueltos.",box);draw2()}
+function combos(S){return S.b?[[0,0],[0,1],[1,0],[1,1]]:[[0],[1]]}
+function tgt(S,r){return G[S.g].f(r[0],r[1]||0)}
+function draw2(){var S=RC[ri],cs=combos(S),n=cs.length,w=700/n;c.fillStyle="#fbfaf3";c.fillRect(0,0,700,250);
+if(!tested){tx("Elige una compuerta y pulsa «Probar mi diseño»",350,125,16,"#46605a");return}
+cs.forEach(function(r,i){var x0=i*w+14,cw=w-28,v=G[sel].f(r[0],r[1]||0),want=tgt(S,r),ok=v===want;
+cellDraw(x0,50,cw,110,v,v);
+ball(x0+24,34,OA,r[0],"A");if(S.b)ball(x0+cw-24,34,OB,r[1],"B");
+tx(v?"💡 brilla":"apagada",x0+cw/2,112,15,v?"#1d7a40":"#6a6a58",null,1);
+tx("debe: "+(want?"brillar":"estar apagada"),x0+cw/2,188,13,"#17302a");tx(ok?"✅ coincide":"❌ no coincide",x0+cw/2,212,14,ok?"#1d7a40":RD,null,1)})}
+function check(){var S=RC[ri],cs=combos(S),bad=cs.filter(function(r){return G[sel].f(r[0],r[1]||0)!==tgt(S,r)}).length;
+if(!bad){solved[ri]=1;OUT.innerHTML="✅ <b>¡Correcto!</b> "+S.w+" Puntaje: <b>"+Object.keys(solved).length+" de "+RC.length+"</b>."}
+else OUT.innerHTML="❌ <b>No coincide en "+bad+" de "+cs.length+" casos.</b> Mira los casos marcados en rojo y compáralos con lo que pide el problema. Pista: "+(S.b?"piensa si deben cumplirse <b>las dos</b> señales o basta <b>una</b>, y si el resultado se invierte.":"piensa si la salida debe ser igual o contraria a la entrada.")}
+build();
+stop=H.loop(function(dt){if(!c||!frame||!H.vis(c))return;t+=dt;frame(dt)});
+return function(){if(stop)stop()}};
 /* ===== pegamento: paneles y navegación ===== */
 var ig=document.getElementById("igrid"),ip=document.getElementById("ipanel"),icl=null,pg=document.getElementById("pgrid"),pp=document.getElementById("ppanel"),pcl=null;
 var PW2=[100,88,76,64,54,44];ig.innerHTML='<div class="pyr"><p class="pyt">▲ Más general</p>'+IDEAS.slice().reverse().map(function(t,i){return '<button type="button" class="tqc pyl" data-k="'+t.k+'" aria-pressed="false" style="width:'+PW2[5-i]+'%"><span class="tqe">'+t.e+'</span><span class="pyn"><small>Nivel '+t.lv+' · '+t.x.l+'</small><b>'+t.n+'</b></span></button>'}).join("")+'<p class="pyt">▼ Más particular</p></div>';
@@ -3892,13 +4004,22 @@ ip.innerHTML='<h4>'+t.e+' '+t.n+'</h4><p class="pyb"><b>Nivel '+t.lv+' de 6 · '
 markAll(ip);if(icl){icl();icl=null}var wd=document.getElementById("iwid");if(IW[k]){icl=IW[k](wd)||null;H.el("p","note swh","↔ En el celular, desliza el dibujo hacia los lados para verlo completo.",wd)}else wd.remove();
 ip.scrollIntoView({behavior:"smooth",block:"nearest"})}
 function psel(k){var t=PD[k];if(!t)return;mark2(pg,k);
-ip=null;pp.innerHTML='<h4>'+t.e+' '+t.n+'</h4><p class="bigq">'+t.q+'</p><div class="stats">'+t.st.map(function(s){return '<div class="stc"><b>'+s[0]+'</b><span>'+s[1]+'</span></div>'}).join("")+'</div><p><b>¿Por qué ocurre?</b></p>'+t.why.map(function(p){return '<p>'+p+'</p>'}).join("")+'<div class="wid" id="pwid"></div><p><b>✅ Avances: lo que sí está funcionando</b></p>'+ul(t.av)+'<p><b>🙋 Qué puedes hacer</b></p>'+ul(t.yo)+'<p class="ojo"><b>⚠️ Ojo con esto:</b> '+t.oj+'</p><p class="src"><b>Fuentes:</b> '+t.src.map(function(s){return '<a href="'+s[1]+'" target="_blank" rel="noopener noreferrer">'+s[0]+'</a>'}).join(" · ")+'</p><p class="note">Las cifras son de las fuentes citadas y pueden actualizarse. Esto es divulgación, no consejo médico ni técnico.</p>';
+ip=null;pp.innerHTML='<h4>'+t.e+' '+t.n+'</h4><p class="bigq">'+t.q+'</p><div class="stats">'+t.st.map(function(s){return '<div class="stc"><b>'+s[0]+'</b><span>'+s[1]+'</span></div>'}).join("")+'</div><p><b>'+(t.wt||'¿Por qué ocurre?')+'</b></p>'+t.why.map(function(p){return '<p>'+p+'</p>'}).join("")+'<div class="wid" id="pwid"></div><p><b>✅ Avances: lo que sí está funcionando</b></p>'+ul(t.av)+'<p><b>🙋 Qué puedes hacer</b></p>'+ul(t.yo)+'<p class="ojo"><b>⚠️ Ojo con esto:</b> '+t.oj+'</p><p class="src"><b>Fuentes:</b> '+t.src.map(function(s){return '<a href="'+s[1]+'" target="_blank" rel="noopener noreferrer">'+s[0]+'</a>'}).join(" · ")+'</p><p class="note">Las cifras son de las fuentes citadas y pueden actualizarse. Esto es divulgación, no consejo médico ni técnico.</p>';
 ip=document.getElementById("ipanel");markAll(pp);if(pcl){pcl();pcl=null}var wd=document.getElementById("pwid");if(PW[k]){pcl=PW[k](wd)||null;H.el("p","note swh","↔ En el celular, desliza el dibujo hacia los lados para verlo completo.",wd)}else wd.remove();
 pp.scrollIntoView({behavior:"smooth",block:"nearest"})}
 ig.addEventListener("click",function(e){var b=e.target.closest("button");if(b)isel(b.getAttribute("data-k"))});
 pg.addEventListener("click",function(e){var b=e.target.closest("button");if(b)psel(b.getAttribute("data-k"))});
 document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest("[data-go]");if(!a)return;e.preventDefault();var p=a.getAttribute("data-go").split(":");show(p[0]);if(p[1]){if(p[0]==="tec")tsel(p[1]);else if(p[0]==="ini")isel(p[1]);else if(p[0]==="prob")psel(p[1])}});
 ["#vini .hero","#vini .sub","#vtl .hero","#vtl .sub","#vprob .hero","#vprob .sub"].forEach(function(q){[].forEach.call(document.querySelectorAll(q),function(x){markAll(x)})});
+
+/* pegar signos de puntuación al término subrayado (evita "(" o ")" o "," solos en una línea) */
+(function(){var busy=false,tm=null;
+function fix(){if(busy)return;busy=true;try{[].forEach.call(document.querySelectorAll("button.gw"),function(b){if(b.parentNode.className==="nw")return;var pre="",suf="",pv=b.previousSibling,n=b.nextSibling,m;
+if(pv&&pv.nodeType===3&&(m=/[(«“\[¿¡]+$/.exec(pv.nodeValue))){pre=m[0];pv.nodeValue=pv.nodeValue.slice(0,m.index)}
+if(n&&n.nodeType===3&&(m=/^[,.;:!?)»”\]]+/.exec(n.nodeValue))){suf=m[0];n.nodeValue=n.nodeValue.slice(m[0].length)}
+if(!pre&&!suf)return;var s=document.createElement("span");s.className="nw";b.parentNode.insertBefore(s,b);if(pre)s.appendChild(document.createTextNode(pre));s.appendChild(b);if(suf)s.appendChild(document.createTextNode(suf))})}catch(e){}busy=false}
+function later(){clearTimeout(tm);tm=setTimeout(fix,60)}
+new MutationObserver(later).observe(document.body,{childList:true,subtree:true});fix();})();
 
 })();
 })();
